@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BooksDetails from '../../components/sections/book-detail/BooksDetails.astro';
+import { getBooks, type Book } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books.map((book) => ({ params: { slug: book.slug }, props: { book } }));
+}
+
+interface Props {
+  book: Book;
+}
+
+const { book } = Astro.props;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Book',
+  name: book.title,
+  description: book.subtitle ?? undefined,
+  image: book.coverImage?.url,
+  ...(book.rating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: book.rating, bestRating: 5 } } : {}),
+};
+---
+
+<BaseLayout title={book.title} rawTitle description={book.subtitle ?? undefined} image={book.coverImage?.url} headerVariant="solid" bodyClass="body" jsonLd={jsonLd}>
+  <BooksDetails book={book} />
+</BaseLayout>

@@ -1,0 +1,40 @@
+---
+/**
+ * Blog post card.
+ * grid:  home "latest" list and "Related blogs" on post pages
+ * list:  blog listing page grid
+ * slide: mobile sliders
+ */
+import { blogUrl, type Blog } from '../../lib/strapi';
+
+interface Props {
+  post: Blog;
+  variant?: 'grid' | 'list' | 'slide';
+}
+
+const { post, variant = 'grid' } = Astro.props;
+const href = blogUrl(post);
+const image = post.thumbnailImage;
+const itemClass = { grid: 'blog-cms-item w-dyn-item', list: 'blog-cms-item-v1 w-dyn-item', slide: 'w-dyn-item' }[variant];
+const cardClass = { grid: 'blog-card', list: 'blog-card align-center is-bg-color', slide: 'blog-card align-center' }[variant];
+---
+
+<div role="listitem" class={itemClass}>
+  <div class={cardClass}>
+    {
+      variant === 'grid' ? (
+        <div class="div-block">
+          <a href={href} class="blog-image-wrapper w-inline-block"><img src={image?.url} loading="lazy" alt={image?.alternativeText || 'Blog Image'} class="blog-image" /></a>
+        </div>
+      ) : (
+        <a href={href} class="blog-image-wrapper w-inline-block"><img src={image?.url} loading="lazy" alt={image?.alternativeText || 'Blog Image'} class="blog-image" /></a>
+      )
+    }
+    <div class="blog-content-blog">
+      <a aria-label="Blog Title Link" href={href} class="blog-title-link w-inline-block">
+        <h3 class="blog-title">{post.title}</h3>
+      </a>
+      <div class="blog-read-time-text">{post.readTime}</div>
+    </div>
+  </div>
+</div>

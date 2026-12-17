@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogDetails from '../../components/sections/blog-detail/BlogDetails.astro';
+import RelatedBlogs from '../../components/sections/blog-detail/Blog.astro';
+import { blocksToText } from '../../lib/blocks';
+import { getBlogs, type Blog } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const posts = await getBlogs();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+interface Props {
+  post: Blog;
+}
+
+const { post } = Astro.props;
+const description = blocksToText(post.content) || post.readTime || undefined;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description,
+  image: post.bannerImage?.url,
+};
+---
+
+<BaseLayout title={post.title} rawTitle description={description} image={post.bannerImage?.url} headerVariant="solid" jsonLd={jsonLd}>
+  <BlogDetails post={post} />
+  <RelatedBlogs />
+</BaseLayout>

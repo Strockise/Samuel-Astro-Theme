@@ -1,0 +1,27 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import { srcset, type Blog } from '../../../lib/strapi';
+
+interface Props {
+  post: Blog;
+}
+
+const { post } = Astro.props;
+const image = post.bannerImage;
+---
+
+<section class="section-blog-details">
+  <div class="section-gap top-none">
+    <div class="w-layout-blockcontainer container-small w-container">
+      <div class="blog-details-wrapper">
+        <div class="section-header-block">
+          <h1 class="heading-style-h1 is-small">{post.title}</h1>
+        </div>
+        <div class="blog-details-image-wrap"><img src={image?.url} loading="lazy" alt={image?.alternativeText || 'Blog Details Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 939px" srcset={srcset(image)} class="blog-details-image" /></div>
+        <div class="blog-details-block">
+          <div page-scroll="scroll" class="blog-details w-richtext" set:html={renderBlocks(post.content)} />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

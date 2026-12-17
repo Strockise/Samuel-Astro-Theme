@@ -1,0 +1,78 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import { srcset, type CaseStudy } from '../../../lib/strapi';
+
+interface Props {
+  caseStudy: CaseStudy;
+}
+
+const { caseStudy } = Astro.props;
+const banner = caseStudy.bannerImage;
+const logo = caseStudy.logo;
+---
+
+<section class="section-case-study-details">
+  <div class="section-gap top-none">
+    <div class="w-layout-blockcontainer container-small w-container">
+      <div class="case-study-details-wrapper">
+        <div class="case-study-details-header">
+          <div class="section-header-block">
+            <h1 class="heading-style-h1">{caseStudy.detailsTitle}</h1>
+          </div>
+          <div class="section-summery-block">
+            <p class="body-text-main oppacity-70">{caseStudy.detailsSummary}</p>
+          </div>
+        </div>
+        <div class="case-study-details-image-wrapper">
+          <div class="case-study-details-image-wrap"><img src={banner?.url} loading="lazy" alt={banner?.alternativeText || ''} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 939px" srcset={srcset(banner)} class="case-study-details-image-block" /></div>
+          <div class="case-study-logo-wrapper is-01"><img src={logo?.url} loading="lazy" alt={logo?.alternativeText || ''} class="case-study-logo" /></div>
+        </div>
+        <div class="case-study-details-content-wrapper">
+          <div page-scroll="scroll" class="case-study-details-block">
+            <div class="section-header-block">
+              <h2 class="case-study-header">The Company</h2>
+              <div class="section-line is-small"></div>
+            </div>
+            <div class="case-study-details-wrap">
+              <div class="case-study-details w-richtext" set:html={renderBlocks(caseStudy.companyOverview)} />
+            </div>
+          </div>
+          <div page-scroll="scroll" class="case-study-details-block">
+            <div class="case-styudy-header">
+              <div class="section-header-block">
+                <h2 class="case-study-header">The Market Was Broken</h2>
+              </div>
+              <div class="section-line is-small"></div>
+            </div>
+            <div class="case-study-details-wrap">
+              <div class="case-study-details w-richtext" set:html={renderBlocks(caseStudy.challenge)} />
+            </div>
+          </div>
+          <div page-scroll="scroll" class="case-study-details-block">
+            <div class="case-styudy-header">
+              <div class="section-header-block">
+                <h2 class="case-study-header">How We Built The Growth Engine</h2>
+              </div>
+              <div class="section-line is-small"></div>
+            </div>
+            <div class="case-study-details-wrap">
+              <div class="case-study-details w-richtext" set:html={renderBlocks(caseStudy.strategy)} />
+            </div>
+          </div>
+          <div page-scroll="scroll" class="case-study-details-block">
+            <div class="case-styudy-header">
+              <div class="section-header-block">
+                <h2 class="case-study-header">The Results</h2>
+              </div>
+              <div class="section-line is-small"></div>
+            </div>
+            <div class="case-study-details-wrap">
+              <div class="case-study-details w-richtext" set:html={renderBlocks(caseStudy.results)} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-linear is-02"></div>
+    </div>
+  </div>
+</section>

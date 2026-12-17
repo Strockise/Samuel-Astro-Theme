@@ -1,0 +1,58 @@
+---
+import CaseStudyCard from '../../cards/CaseStudyCard.astro';
+import { getCaseStudies } from '../../../lib/strapi';
+
+const caseStudies = await getCaseStudies();
+---
+
+<section class="section-case-study">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-xl w-container">
+      <div class="case-study-wrapper-two">
+        <div class="section-header-block">
+          <h2 class="heading-style-h2">All case study</h2>
+        </div>
+        <div class="case-study-content-wrapper-two">
+          <div class="case-study-content-block-two desktop">
+            <div class="case-study-cms-list-wrapper w-dyn-list">
+              {caseStudies.length > 0 ? (
+                <div role="list" class="case-study-cms-list-two w-dyn-items">
+                  {caseStudies.map((caseStudy) => <CaseStudyCard caseStudy={caseStudy} variant="list" />)}
+                </div>
+              ) : (
+                <div class="w-dyn-empty"><div>No items found.</div></div>
+              )}
+            </div>
+          </div>
+          <div class="case-study-content-block-two mobile">
+            <div data-delay="4000" data-animation="slide" class="case-study-slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+              <div class="case-study-slider-mask w-slider-mask">
+                {caseStudies.map((caseStudy) => (
+                  <div class="case-study-slider w-slide">
+                    <div class="case-study-cms-list-wrapper w-dyn-list">
+                      <div role="list" class="case-study-cms-list-two w-dyn-items">
+                        <CaseStudyCard caseStudy={caseStudy} variant="slide" />
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div class="slider-arrow is-left w-slider-arrow-left">
+                <div class="slider-arrow-icon w-embed"><svg width="12" height="24" viewBox="0 0 12 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 22.6654C10 22.6654 2 14.8094 2 11.9987C2 9.18776 10 1.33203 10 1.33203" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="slider-arrow is-right w-slider-arrow-right">
+                <div class="slider-arrow-icon is-rotate w-embed"><svg width="12" height="24" viewBox="0 0 12 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 22.6654C10 22.6654 2 14.8094 2 11.9987C2 9.18776 10 1.33203 10 1.33203" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="slide-nav w-slider-nav w-round w-num"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-linear"></div>
+    </div>
+  </div>
+</section>

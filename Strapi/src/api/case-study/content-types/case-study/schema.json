@@ -1,0 +1,66 @@
+{
+  "kind": "collectionType",
+  "collectionName": "case_studies",
+  "info": {
+    "singularName": "case-study",
+    "pluralName": "case-studies",
+    "displayName": "Case Study",
+    "description": "Client case studies: a card (name, short description, thumbnail, logo) and a detail page with four story sections."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "shortDescription": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "thumbnailImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "detailsTitle": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "detailsSummary": {
+      "type": "text",
+      "maxLength": 400
+    },
+    "bannerImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "companyOverview": {
+      "type": "blocks"
+    },
+    "challenge": {
+      "type": "blocks"
+    },
+    "strategy": {
+      "type": "blocks"
+    },
+    "results": {
+      "type": "blocks"
+    }
+  }
+}

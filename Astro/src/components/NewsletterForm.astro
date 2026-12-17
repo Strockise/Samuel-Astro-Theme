@@ -1,0 +1,22 @@
+---
+/**
+ * Footer newsletter sign-up. Submissions are handled by src/scripts/forms.ts:
+ * set `action` to your form endpoint (Formspree, Basin, your own API…) to deliver them.
+ */
+interface Props {
+  action?: string;
+}
+const { action } = Astro.props;
+---
+
+<div class="footer-form-block w-form">
+  <form id="email-form" name="email-form" data-name="Email Form" method="post" action={action} class="footer-form"><label for="name" class="body-text-main text-color-white">Weekly Frameworks For Builders</label>
+    <div class="footer-form-field-wrap"><input class="footer-form-text-field w-input" maxlength="256" name="name" data-name="Name" placeholder="Email Address" type="email" id="name" required="" autocomplete="email" /><input type="submit" data-wait="Please wait..." class="footer-button w-button" value="Subscribe" /></div>
+  </form>
+  <div class="success-message w-form-done">
+    <div class="success-message-text">Thank you! Your submission has been received!</div>
+  </div>
+  <div class="error-message w-form-fail">
+    <div>Oops! Something went wrong while submitting the form.</div>
+  </div>
+</div>

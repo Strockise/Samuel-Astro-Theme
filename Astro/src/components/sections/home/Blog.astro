@@ -1,0 +1,69 @@
+---
+import BlogCard from '../../cards/BlogCard.astro';
+import { getBlogs } from '../../../lib/strapi';
+
+const sliderPosts = (await getBlogs()).slice(1, 7);
+const latestPosts = (await getBlogs()).slice(1, 5);
+---
+
+<section class="section-blog">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-xl w-container">
+      <div class="blog-wrapper">
+        <div page-scroll="scroll" class="blog-left-wrapper">
+          <div class="section-header-block">
+            <h2 class="heading-style-h2">Ideas For People Who Actually Build</h2>
+          </div>
+          <div class="blog-button-wrap">
+            <a href="/blogs" class="secondary-button w-inline-block">
+              <div class="button-text-wrapper">
+                <div class="button-text">See all blogs</div>
+                <div class="button-text">See all blogs</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="blog-content-wrapper-two">
+          <div class="blog-content-wrapper desktop">
+            <div class="blog-cms-list-wrapper w-dyn-list">
+              {latestPosts.length > 0 ? (
+                <div page-scroll="scroll" role="list" class="blog-cms-list w-dyn-items">
+                  {latestPosts.map((post) => <BlogCard post={post} variant="grid" />)}
+                </div>
+              ) : (
+                <div class="w-dyn-empty"><div>No items found.</div></div>
+              )}
+            </div>
+          </div>
+          <div class="blog-content-wrap mobile">
+            <div data-delay="4000" data-animation="slide" class="blog-slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+              <div class="blog-slidider-mask w-slider-mask">
+                {sliderPosts.map((post) => (
+                  <div class="blog-slider w-slide">
+                    <div class="collection-list-wrapper w-dyn-list">
+                      <div role="list" class="collection-list w-dyn-items">
+                        <BlogCard post={post} variant="slide" />
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div class="slider-arrow is-left w-slider-arrow-left">
+                <div class="slider-arrow-icon w-embed"><svg width="12" height="24" viewBox="0 0 12 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 22.6654C10 22.6654 2 14.8094 2 11.9987C2 9.18776 10 1.33203 10 1.33203" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="slider-arrow is-right w-slider-arrow-right">
+                <div class="slider-arrow-icon is-rotate w-embed"><svg width="12" height="24" viewBox="0 0 12 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 22.6654C10 22.6654 2 14.8094 2 11.9987C2 9.18776 10 1.33203 10 1.33203" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <div class="slide-nav w-slider-nav w-round w-num"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-linear"></div>
+  </div>
+</section>

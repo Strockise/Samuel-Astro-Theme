@@ -1,0 +1,105 @@
+---
+/** Site footer: call to action, newsletter form, link columns, social links and credits. */
+import { footer, navigation, social } from '../config/site';
+import { linkAttrs } from '../lib/current';
+import NewsletterForm from './NewsletterForm.astro';
+
+const { pathname } = Astro.url;
+const year = 2026;
+---
+
+<section class="section-footer">
+  <div class="footer-bg-color">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="footer-wrapper">
+        <div class="footer-top-wrap">
+          <div class="footer-header-wrapper">
+            <div class="footer-left-wrap">
+              <div class="section-header-block">
+                <h2 class="footer-headear">{footer.heading}</h2>
+              </div>
+              <div class="footer-button-wrap">
+                <a {...linkAttrs(navigation.cta.href, pathname, 'secondary-button w-inline-block')}>
+                  <div class="button-text-wrapper">
+                    <div class="button-text">{navigation.cta.label}</div>
+                    <div class="button-text">{navigation.cta.label}</div>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="footer-form-wrapper">
+              <div class="footer-form-text">
+                <p class="footer-text">Join <span class="text-span">50,000+</span> founders learning how to build, scale, and acquire profitable businesses.</p>
+              </div>
+              <div class="footer-form-wrap">
+                <NewsletterForm />
+              </div>
+            </div>
+          </div>
+          <div class="footer-line"></div>
+        </div>
+        <div class="footer-link-wrapper">
+          <div class="footer-link-block">
+            {
+              footer.columns.map((column) => (
+                <div class="footer-link-wrap">
+                  {column.map((link) => (
+                    <a {...linkAttrs(link.href, pathname, 'footer-link')}>{link.label}</a>
+                  ))}
+                </div>
+              ))
+            }
+          </div>
+          <div class="footer-line"></div>
+        </div>
+        <div class="footer-link-wrapper">
+          <div class="footer-link-block is-01">
+            <div class="footer-link-wrap">
+              <div class="body-text-main text-color-white">Social media</div>
+              <div class="footer-social-link-wrap">
+                <a href={social.x} target="_blank" rel="noopener noreferrer" aria-label="X" class="footer-social-link w-inline-block">
+                  <div class="footer-social-icon w-embed"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M15.743 0H18.7952L12.1285 7.21556L20 17H13.8153L8.99598 11.0689L3.45382 17H0.401606L7.5502 9.29333L0 0H6.34538L10.7229 5.44L15.743 0ZM14.6586 15.2622H16.3454L5.42169 1.62444H3.5743L14.6586 15.2622Z" fill="currentColor"></path>
+                    </svg></div>
+                </a>
+                <a href={social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social-link w-inline-block">
+                  <div class="footer-social-icon w-embed"><svg width="10" height="19" viewBox="0 0 10 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.34475 10.6068L9.86301 7.19417H6.621V4.97959C6.621 4.04596 7.07386 3.13592 8.52598 3.13592H10V0.230583C10 0.230583 8.66226 0 7.38333 0C4.7132 0 2.96804 1.63437 2.96804 4.5932V7.19417H0V10.6068H2.96804V18.8566C3.56317 18.9509 4.17315 19 4.79452 19C5.41589 19 6.02587 18.9509 6.621 18.8566V10.6068H9.34475Z" fill="currentColor"></path>
+                    </svg></div>
+                </a>
+                <a href={social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social-link w-inline-block">
+                  <div class="footer-social-icon w-embed"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                      <path d="M16.5 12C16.5 14.4853 14.4853 16.5 12 16.5C9.51472 16.5 7.5 14.4853 7.5 12C7.5 9.51472 9.51472 7.5 12 7.5C14.4853 7.5 16.5 9.51472 16.5 12Z" stroke="currentColor" stroke-width="1.5"></path>
+                      <path d="M17.509 6.5H17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </a>
+                <a href={social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-link w-inline-block">
+                  <div class="footer-social-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8.91296 8.98945V15.0195H5.54688V4.44627H8.74775V6.38744H8.86477C9.09882 5.74038 9.49807 5.23329 10.0625 4.86617C10.627 4.49445 11.2993 4.30859 12.0794 4.30859C12.8228 4.30859 13.4676 4.47609 14.0137 4.8111C14.5644 5.14151 14.9912 5.60501 15.2941 6.20159C15.6015 6.79358 15.753 7.48653 15.7484 8.28044V15.0195H12.3823V8.94126C12.3869 8.35386 12.2377 7.89495 11.9349 7.56454C11.6366 7.23413 11.2213 7.06892 10.6889 7.06892C10.3356 7.06892 10.0235 7.14693 9.75276 7.30296C9.48659 7.4544 9.28008 7.67238 9.13323 7.95691C8.99097 8.24143 8.91755 8.58561 8.91296 8.98945Z" fill="currentColor"></path>
+                      <path d="M0.0413016 15.02V4.44681H3.40738V15.02H0.0413016ZM1.72779 3.21465C1.25511 3.21465 0.848978 3.05862 0.509387 2.74656C0.169796 2.42991 0 2.04902 0 1.60388C0 1.16333 0.169796 0.787026 0.509387 0.474969C0.848978 0.158323 1.25511 0 1.72779 0C2.20505 0 2.61118 0.158323 2.94618 0.474969C3.28577 0.787026 3.45557 1.16333 3.45557 1.60388C3.45557 2.04902 3.28577 2.42991 2.94618 2.74656C2.61118 3.05862 2.20505 3.21465 1.72779 3.21465Z" fill="currentColor"></path>
+                    </svg></div>
+                </a>
+              </div>
+            </div>
+            <div class="footer-link-wrap is-horizontal">
+              {footer.utility.map((link) => <a {...linkAttrs(link.href, pathname, 'footer-link is-small')}>{link.label}</a>)}
+            </div>
+            <div class="footer-link-wrap">
+              <div class="footer-copyright-text-wrap">
+                <div class="footer-copyright-text">© {year} - Developed by</div>
+                <a href={footer.credits.developer.href} target="_blank" rel="noopener noreferrer" class="footer-link copyright-link">{footer.credits.developer.label}</a>
+              </div>
+              <div class="footer-copyright-text-wrap">
+                <div class="footer-copyright-text">Powered by</div>
+                <a href={footer.credits.poweredBy.href} target="_blank" rel="noopener noreferrer" class="footer-link copyright-link">{footer.credits.poweredBy.label}</a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-line"></div>
+        </div>
+        <a {...linkAttrs('/', pathname, 'footer-brand-logo w-inline-block')}><img sizes="(max-width: 479px) 95vw, (max-width: 1279px) 97vw, (max-width: 1439px) 1252px, (max-width: 1919px) 1280px, 1520px" srcset="/images/Samuel-p-500.webp 500w, /images/Samuel-p-800.webp 800w, /images/Samuel-p-1080.webp 1080w, /images/Samuel.webp 1521w" alt="Footer Brand Logo" src="/images/Samuel.webp" loading="lazy" class="footer-brand-logo" /></a>
+      </div>
+    </div>
+  </div>
+</section>

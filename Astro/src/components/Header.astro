@@ -1,0 +1,80 @@
+---
+/**
+ * Site header and navigation.
+ * variant "default": transparent header used on pages with a dark hero (home, listings).
+ * variant "solid":   header used on inner pages (about, contact, detail pages, 404).
+ */
+import { navigation } from '../config/site';
+import { linkAttrs } from '../lib/current';
+
+interface Props {
+  variant?: 'default' | 'solid';
+}
+
+const { variant = 'default' } = Astro.props;
+const { pathname } = Astro.url;
+/** Class the template adds to every element that changes in the solid variant. */
+const v = variant === 'solid' ? ' w-variant-266b02cf-064d-aa36-6c5b-55fde846bec9' : '';
+---
+
+<header class={`header${v}`}>
+  <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class={`navbar${v} w-nav`}>
+    <div class="container-main w-container">
+      <div class={`navigation-wrapper${v}`}>
+        <a {...linkAttrs('/', pathname, 'nav-brand-logo-wrap w-nav-brand')}><img src="/images/Nav-Brand.svg" loading="lazy" alt="Brand Logo" class="brand-logo" /></a>
+        <nav role="navigation" class="navigation-menu-wrapper w-nav-menu">
+          <div class="navigation-menu-block">
+            <div class="navigation-menu-item">
+              {navigation.primary.map((link) => <a {...linkAttrs(link.href, pathname, `nav-link${v} w-nav-link`)}>{link.label}</a>)}
+              <div data-hover="true" data-delay="400" class="dropdown-link-wrap w-dropdown">
+                <div class={`nav-link${v} w-dropdown-toggle`}>
+                  <div>{navigation.dropdown.label}</div>
+                  <div class="dropdown-icon w-embed">
+                    <svg width="16" height="10" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </div>
+                </div>
+                <nav class="dropdown-navigation w-dropdown-list">
+                  <div class={`dropdown-navigation-wrapper${v}`}>
+                    <div class="dropdown-navigation-wrap">
+                      <div class="dropdown-navigetion-block">
+                        {navigation.dropdown.links.map((link) => <a {...linkAttrs(link.href, pathname, 'dropdown-link')}>{link.label}</a>)}
+                      </div>
+                    </div>
+                  </div>
+                </nav>
+              </div>
+              {navigation.secondary.map((link) => <a {...linkAttrs(link.href, pathname, `nav-link${v} w-nav-link`)}>{link.label}</a>)}
+            </div>
+            <div class="navbar-button">
+              <a {...linkAttrs(navigation.cta.href, pathname, 'primary-button w-inline-block')}>
+                <div class="button-text-wrapper">
+                  <div class="button-text is-01">{navigation.cta.label}</div>
+                  <div class="button-text is-02">{navigation.cta.label}</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </nav>
+        <div class="nav-button">
+          <a {...linkAttrs(navigation.cta.href, pathname, 'primary-button w-inline-block')}>
+            <div class="button-text-wrapper">
+              <div class="button-text is-01">{navigation.cta.label}</div>
+              <div class="button-text is-02">{navigation.cta.label}</div>
+            </div>
+          </a>
+        </div>
+        <div class="nav-menu w-nav-button" aria-label="Open menu">
+          <div class="code-embed w-embed">
+            <svg width="100%" height="100%" viewBox="0 0 39 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 1.53516H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              <path d="M2 14.5H37" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              <path d="M2 27.4609H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/home/Hero.astro';
+import Marque from '../components/sections/home/Marque.astro';
+import About from '../components/sections/home/About.astro';
+import StrategyGrowth from '../components/sections/home/StrategyGrowth.astro';
+import CaseStudy from '../components/sections/home/CaseStudy.astro';
+import Growth from '../components/sections/home/Growth.astro';
+import Testimonial from '../components/sections/home/Testimonial.astro';
+import Books from '../components/sections/home/Books.astro';
+import Podcast from '../components/sections/home/Podcast.astro';
+import Blog from '../components/sections/home/Blog.astro';
+import { site } from '../config/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  description: site.description,
+  url: Astro.site?.href,
+};
+---
+
+<BaseLayout jsonLd={jsonLd}>
+  <Hero />
+  <Marque />
+  <About />
+  <StrategyGrowth />
+  <CaseStudy />
+  <Growth />
+  <Testimonial />
+  <Books />
+  <Podcast />
+  <Blog />
+</BaseLayout>

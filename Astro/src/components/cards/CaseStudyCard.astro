@@ -1,0 +1,53 @@
+---
+/**
+ * Case study card.
+ * home:  stacked sticky cards on the home page
+ * list:  case study listing grid (desktop)
+ * slide: case study listing slider (mobile)
+ */
+import { caseStudyUrl, type CaseStudy } from '../../lib/strapi';
+import ArrowIcon from '../icons/ArrowIcon.astro';
+
+interface Props {
+  caseStudy: CaseStudy;
+  variant?: 'home' | 'list' | 'slide';
+}
+
+const { caseStudy, variant = 'list' } = Astro.props;
+const href = caseStudyUrl(caseStudy);
+const image = caseStudy.thumbnailImage;
+const logo = caseStudy.logo;
+const isList = variant === 'list';
+---
+
+<div role="listitem" class={variant === 'home' ? 'case-study-cms-item is-case-study w-dyn-item' : 'case-study-cms-item w-dyn-item'}>
+  <div page-scroll={isList ? 'scroll' : undefined} class={isList ? 'case-study-card is-01' : 'case-study-card'}>
+    <div class="case-study-image-wrap">
+      <a aria-label={isList ? 'Case Study Image Link' : undefined} href={href} class="case-study-image-link w-inline-block"><img src={image?.url} loading="lazy" alt={image?.alternativeText || 'Case study Image '} class="case-study-image" /></a>
+      <div class="case-study-logo-wrapper"><img src={logo?.url} loading="lazy" alt={logo?.alternativeText || 'Case Study Logo'} class="case-study-logo" /></div>
+    </div>
+    <div class="case-study-content-wrapper">
+      <div class="case-study-content-block">
+        <a aria-label="Case Study Title Link" href={href} class="case-study-title-link w-inline-block">
+          <h3 class="case-study-title">{caseStudy.name}</h3>
+        </a>
+        <div class="case-study-sub">{caseStudy.shortDescription}</div>
+      </div>
+      <a aria-label={isList ? 'Case Study Link' : undefined} href={href} class="case-study-link w-inline-block">
+        {
+          variant === 'home' ? (
+            <Fragment>
+              <div class="body-text-main">View Case Study</div>
+              <div class="view-case-study-icon w-embed"><ArrowIcon /></div>
+            </Fragment>
+          ) : (
+            <Fragment>
+              <div>View Case Study</div>
+              <div class="w-embed"><ArrowIcon /></div>
+            </Fragment>
+          )
+        }
+      </a>
+    </div>
+  </div>
+</div>

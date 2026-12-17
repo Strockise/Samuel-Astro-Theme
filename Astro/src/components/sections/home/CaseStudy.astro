@@ -1,0 +1,43 @@
+---
+import CaseStudyCard from '../../cards/CaseStudyCard.astro';
+import { getCaseStudies } from '../../../lib/strapi';
+
+const caseStudies = await getCaseStudies();
+---
+
+<section class="section-case-study is-overflow-hidden">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-main is-container-type w-container">
+      <div class="case-study-wrapper">
+        <div page-scroll="scroll" class="case-study-top">
+          <div class="section-header-block max-width-595-px">
+            <h2 class="heading-style-h2">Companies I’ve Built &amp; Invested In</h2>
+          </div>
+          <div class="case-study-button">
+            <a href="/case-study" class="secondary-button w-inline-block">
+              <div class="button-text-wrapper">
+                <div class="button-text">See all Case Study</div>
+                <div class="button-text">See all Case Study</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="case-study-card-block">
+          <div class="case-study-sticky-block">
+            <div class="case-study-row">
+              <div class="case-study-cms-list-wrapper w-dyn-list">
+                {caseStudies.length > 0 ? (
+                  <div role="list" class="case-study-cms-list is-01 w-dyn-items">
+                    {caseStudies.map((caseStudy) => <CaseStudyCard caseStudy={caseStudy} variant="home" />)}
+                  </div>
+                ) : (
+                  <div class="w-dyn-empty"><div>No items found.</div></div>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

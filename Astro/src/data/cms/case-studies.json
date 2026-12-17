@@ -1,0 +1,1726 @@
+[
+  {
+    "documentId": "zds5qyf4pgheb1v2zthk1v0b",
+    "name": "VaultScale SaaS",
+    "slug": "vaultscale-saas",
+    "shortDescription": "Scaled to $42M valuation",
+    "detailsTitle": "VaultScale",
+    "detailsSummary": "How we built a B2B automation platform used by 8,000+ businesses worldwide.",
+    "companyOverview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale is a B2B SaaS platform that helps service businesses automate their operations, sales pipelines, and client onboarding."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The platform was built to solve a major problem:Most service companies lose revenue because their processes are manual."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale replaces that chaos with automation."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Today the platform powers thousands of businesses across marketing agencies, consulting firms, and SaaS startups."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Industry"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "B2B SaaS Automation"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Founded"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "2021"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Team Size"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "38 Employees"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Customers"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "8,000+"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Revenue Model"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Subscription SaaS"
+          }
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Service businesses were drowning in manual work."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leads were being tracked in spreadsheets.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Client onboarding took days.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sales pipelines had zero visibility."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This created three major problems:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Lost revenue opportunities"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Slow customer onboarding"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Poor operational efficie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We saw the gap early and built a platform to solve it."
+          }
+        ]
+      }
+    ],
+    "strategy": [
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "1. Focus on a Specific Market"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Instead of building a generic SaaS tool, we targeted service-based businesses.This allowed us to tailor the product for their exact workflows."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "2. Product-Led Growth"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Users could sign up and start automating workflows within minutes. No sales team required."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "3. High Value Pricing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We positioned the platform as a profit multiplier, not a software tool.That allowed us to charge premium pricing."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "4. Community-Led Marketing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Founders shared case studies and workflows publicly, creating organic growth."
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "type": "heading",
+        "level": 4,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key Metrics"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$18M ARR in 3 Years"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "8,000+ Active Customers"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "40% Profit Margin"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Customer Retention Rate: 91%"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$42M Company Valuation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-17T17:25:24.767Z",
+    "thumbnailImage": {
+      "url": "/cms/Case_study_Image_1_3751e5b0b9.webp",
+      "alternativeText": "VaultScale SaaS",
+      "width": 615,
+      "height": 405,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Image_1_3751e5b0b9.webp",
+          "width": 237,
+          "height": 156
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Image_1_3751e5b0b9.webp",
+          "width": 500,
+          "height": 329
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/Case_study_Banner_Image_2_78388e2508.webp",
+      "alternativeText": "VaultScale banner",
+      "width": 3009,
+      "height": 1650,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 245,
+          "height": 134
+        },
+        "large": {
+          "url": "/cms/large_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 1000,
+          "height": 548
+        },
+        "medium": {
+          "url": "/cms/medium_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 750,
+          "height": 411
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 500,
+          "height": 274
+        }
+      }
+    },
+    "logo": {
+      "url": "/cms/Case_Study_Logo1_045f03b896.svg",
+      "alternativeText": "VaultScale SaaS logo",
+      "width": 138,
+      "height": 53,
+      "formats": null
+    }
+  },
+  {
+    "documentId": "d5mmjkxrgrjf0arcqssy61ck",
+    "name": "GrowthForge",
+    "slug": "growthforge",
+    "shortDescription": "A strategic advisory firm helping companies break through revenue plateaus.",
+    "detailsTitle": "VaultScale",
+    "detailsSummary": "How we built a B2B automation platform used by 8,000+ businesses worldwide.",
+    "companyOverview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale is a B2B SaaS platform that helps service businesses automate their operations, sales pipelines, and client onboarding."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The platform was built to solve a major problem:Most service companies lose revenue because their processes are manual."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale replaces that chaos with automation."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Today the platform powers thousands of businesses across marketing agencies, consulting firms, and SaaS startups."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Industry"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "B2B SaaS Automation"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Founded"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "2021"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Team Size"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "38 Employees"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Customers"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "8,000+"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Revenue Model"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Subscription SaaS"
+          }
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Service businesses were drowning in manual work."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leads were being tracked in spreadsheets.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Client onboarding took days.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sales pipelines had zero visibility."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This created three major problems:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Lost revenue opportunities"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Slow customer onboarding"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Poor operational efficie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We saw the gap early and built a platform to solve it."
+          }
+        ]
+      }
+    ],
+    "strategy": [
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "1. Focus on a Specific Market"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Instead of building a generic SaaS tool, we targeted service-based businesses.This allowed us to tailor the product for their exact workflows."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "2. Product-Led Growth"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Users could sign up and start automating workflows within minutes. No sales team required."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "3. High Value Pricing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We positioned the platform as a profit multiplier, not a software tool.That allowed us to charge premium pricing."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "4. Community-Led Marketing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Founders shared case studies and workflows publicly, creating organic growth"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "type": "heading",
+        "level": 4,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key Metrics"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$18M ARR in 3 Years"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "8,000+ Active Customers"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "40% Profit Margin"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Customer Retention Rate: 91%"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$42M Company Valuation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-17T17:25:23.147Z",
+    "thumbnailImage": {
+      "url": "/cms/Case_study_Image_2_7f07148932.webp",
+      "alternativeText": "GrowthForge",
+      "width": 615,
+      "height": 405,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Image_2_7f07148932.webp",
+          "width": 237,
+          "height": 156
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Image_2_7f07148932.webp",
+          "width": 500,
+          "height": 329
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/Case_study_Banner_Image_3_0e051d4897.webp",
+      "alternativeText": "VaultScale banner",
+      "width": 1505,
+      "height": 825,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Banner_Image_3_0e051d4897.webp",
+          "width": 245,
+          "height": 134
+        },
+        "large": {
+          "url": "/cms/large_Case_study_Banner_Image_3_0e051d4897.webp",
+          "width": 1000,
+          "height": 548
+        },
+        "medium": {
+          "url": "/cms/medium_Case_study_Banner_Image_3_0e051d4897.webp",
+          "width": 750,
+          "height": 411
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Banner_Image_3_0e051d4897.webp",
+          "width": 500,
+          "height": 274
+        }
+      }
+    },
+    "logo": {
+      "url": "/cms/Case_Study_Logo2_7d65688e46.svg",
+      "alternativeText": "GrowthForge logo",
+      "width": 125,
+      "height": 94,
+      "formats": null
+    }
+  },
+  {
+    "documentId": "pvf2o85ku6nx482o0by5llvy",
+    "name": "Operator Academy",
+    "slug": "operator-academy",
+    "shortDescription": "An online learning platform teaching entrepreneurs how to scale profitable companies.",
+    "detailsTitle": "VaultScale",
+    "detailsSummary": "How we built a B2B automation platform used by 8,000+ businesses worldwide.",
+    "companyOverview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale is a B2B SaaS platform that helps service businesses automate their operations, sales pipelines, and client onboarding."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The platform was built to solve a major problem:Most service companies lose revenue because their processes are manual."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale replaces that chaos with automation."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Today the platform powers thousands of businesses across marketing agencies, consulting firms, and SaaS startups."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Industry"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "B2B SaaS Automation"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Founded"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "2021"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Team Size"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "38 Employees"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Customers"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "8,000+"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Revenue Model"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Subscription SaaS"
+          }
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Service businesses were drowning in manual work."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leads were being tracked in spreadsheets.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Client onboarding took days.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sales pipelines had zero visibility."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This created three major problems:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Lost revenue opportunities"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Slow customer onboarding"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Poor operational efficie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We saw the gap early and built a platform to solve it."
+          }
+        ]
+      }
+    ],
+    "strategy": [
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "1. Focus on a Specific Market"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Instead of building a generic SaaS tool, we targeted service-based businesses.This allowed us to tailor the product for their exact workflows."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "2. Product-Led Growth"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Users could sign up and start automating workflows within minutes. No sales team required."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "3. High Value Pricing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We positioned the platform as a profit multiplier, not a software tool.That allowed us to charge premium pricing."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "4. Community-Led Marketing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Founders shared case studies and workflows publicly, creating organic growth"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "type": "heading",
+        "level": 4,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key Metrics"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$18M ARR in 3 Years"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "8,000+ Active Customers"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "40% Profit Margin"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Customer Retention Rate: 91%"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$42M Company Valuation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-17T17:25:19.521Z",
+    "thumbnailImage": {
+      "url": "/cms/Case_study_Image_3_7377da7628.webp",
+      "alternativeText": "Operator Academy",
+      "width": 615,
+      "height": 405,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Image_3_7377da7628.webp",
+          "width": 237,
+          "height": 156
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Image_3_7377da7628.webp",
+          "width": 500,
+          "height": 329
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/Case_study_Image_5_aa5c5bc469.webp",
+      "alternativeText": "VaultScale banner",
+      "width": 2006,
+      "height": 1100,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Image_5_aa5c5bc469.webp",
+          "width": 245,
+          "height": 134
+        },
+        "medium": {
+          "url": "/cms/medium_Case_study_Image_5_aa5c5bc469.webp",
+          "width": 750,
+          "height": 411
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Image_5_aa5c5bc469.webp",
+          "width": 500,
+          "height": 274
+        },
+        "large": {
+          "url": "/cms/large_Case_study_Image_5_aa5c5bc469.webp",
+          "width": 1000,
+          "height": 548
+        }
+      }
+    },
+    "logo": {
+      "url": "/cms/Case_Study_Logo3_bfba39d58a.svg",
+      "alternativeText": "Operator Academy logo",
+      "width": 161,
+      "height": 50,
+      "formats": null
+    }
+  },
+  {
+    "documentId": "ivxfgluez0oodfisr69h3qar",
+    "name": "BlackBridge Capital",
+    "slug": "blackbridge-capital",
+    "shortDescription": "Private investment firm focused on acquiring and scaling profitable digital businesses.",
+    "detailsTitle": "VaultScale",
+    "detailsSummary": "How we built a B2B automation platform used by 8,000+ businesses worldwide.",
+    "companyOverview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale is a B2B SaaS platform that helps service businesses automate their operations, sales pipelines, and client onboarding."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The platform was built to solve a major problem:Most service companies lose revenue because their processes are manual."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "VaultScale replaces that chaos with automation."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Today the platform powers thousands of businesses across marketing agencies, consulting firms, and SaaS startups."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Industry"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "B2B SaaS Automation"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Founded"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "2021"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Team Size"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "38 Employees"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Customers"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "8,000+"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Revenue Model"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Subscription SaaS"
+          }
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Service businesses were drowning in manual work."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leads were being tracked in spreadsheets.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Client onboarding took days.\n"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sales pipelines had zero visibility."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This created three major problems:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "ordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Lost revenue opportunities"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Slow customer onboarding"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Poor operational efficie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We saw the gap early and built a platform to solve it."
+          }
+        ]
+      }
+    ],
+    "strategy": [
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "1. Focus on a Specific Market"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Instead of building a generic SaaS tool, we targeted service-based businesses.This allowed us to tailor the product for their exact workflows."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "2. Product-Led Growth"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Users could sign up and start automating workflows within minutes. No sales team required."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "3. High Value Pricing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We positioned the platform as a profit multiplier, not a software tool.That allowed us to charge premium pricing."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "4. Community-Led Marketing"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Founders shared case studies and workflows publicly, creating organic growth"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "type": "heading",
+        "level": 4,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key Metrics"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$18M ARR in 3 Years"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "8,000+ Active Customers"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "40% Profit Margin"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Customer Retention Rate: 91%"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "$42M Company Valuation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-17T17:25:12.714Z",
+    "thumbnailImage": {
+      "url": "/cms/Case_study_Image_4_9c16260222.webp",
+      "alternativeText": "BlackBridge Capital",
+      "width": 615,
+      "height": 405,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Image_4_9c16260222.webp",
+          "width": 237,
+          "height": 156
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Image_4_9c16260222.webp",
+          "width": 500,
+          "height": 329
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/Case_study_Banner_Image_2_78388e2508.webp",
+      "alternativeText": "VaultScale banner",
+      "width": 3009,
+      "height": 1650,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 245,
+          "height": 134
+        },
+        "large": {
+          "url": "/cms/large_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 1000,
+          "height": 548
+        },
+        "medium": {
+          "url": "/cms/medium_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 750,
+          "height": 411
+        },
+        "small": {
+          "url": "/cms/small_Case_study_Banner_Image_2_78388e2508.webp",
+          "width": 500,
+          "height": 274
+        }
+      }
+    },
+    "logo": {
+      "url": "/cms/Case_Study_Logo4_2734a1d1f0.svg",
+      "alternativeText": "BlackBridge Capital logo",
+      "width": 126,
+      "height": 129,
+      "formats": null
+    }
+  }
+]

@@ -1,0 +1,58 @@
+---
+/** Book card used on the home page and the books listing (grid and mobile slider). */
+import { bookUrl, srcset, type Book } from '../../lib/strapi';
+import StarIcon from '../icons/StarIcon.astro';
+
+interface Props {
+  book: Book;
+  /** Adds the scroll-reveal animation hook used by the desktop grids. */
+  pageScroll?: boolean;
+  /** Extra class on the "Sold" value (the books listing grid styles it). */
+  soldClass?: string;
+  /** Target of the "Buy Book" button. */
+  buyHref?: string;
+}
+
+const { book, pageScroll = false, soldClass, buyHref = '/contact' } = Astro.props;
+const href = bookUrl(book);
+const image = book.coverImage;
+---
+
+<div role="listitem" class="books-cms-item w-dyn-item">
+  <div page-scroll={pageScroll ? 'scroll' : undefined} class="books-card-block">
+    <a href={href} class="books-image-wrapper w-inline-block"><img src={image?.url} loading="lazy" alt={image?.alternativeText || 'Books Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px" srcset={srcset(image)} class="books-image" /></a>
+    <div class="books-content-wrap">
+      <div class="books-rating-wrapper">
+        <div class="books-rating-wrapper">
+          <div class="body-text-main oppacity-70">Rating:</div>
+          <div class="books-rating-rate-wrap">
+            <div class="books-rating-star w-embed"><StarIcon /></div>
+            <div>{book.rating}</div>
+          </div>
+        </div>
+        <div class="books-line"></div>
+        <div class="books-sold-text-wrap">
+          <div class="body-text-main oppacity-70">Sold:</div>
+          <div class={soldClass}>{book.sold}</div>
+        </div>
+      </div>
+      <div class="books-content-block">
+        <a aria-label="Books Title Link" href={href} class="books-title-link w-inline-block">
+          <h3 class="books-title">{book.title}</h3>
+        </a>
+        <p class="books-sub-title">{book.subtitle}</p>
+      </div>
+      <div class="books-button-wrapper">
+        <a href={buyHref} class="secondary-button w-inline-block">
+          <div class="button-text-wrapper">
+            <div class="button-text">Buy Book</div>
+            <div class="button-text">Buy Book</div>
+          </div>
+        </a>
+        <a href={href} class="books-link w-inline-block">
+          <div>Book Details</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

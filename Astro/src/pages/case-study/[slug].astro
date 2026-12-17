@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseStudyDetails from '../../components/sections/case-study-detail/CaseStudyDetails.astro';
+import { getCaseStudies, type CaseStudy } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const caseStudies = await getCaseStudies();
+  return caseStudies.map((caseStudy) => ({ params: { slug: caseStudy.slug }, props: { caseStudy } }));
+}
+
+interface Props {
+  caseStudy: CaseStudy;
+}
+
+const { caseStudy } = Astro.props;
+const description = caseStudy.shortDescription ?? caseStudy.detailsSummary ?? undefined;
+---
+
+<BaseLayout title={caseStudy.name} rawTitle description={description} image={caseStudy.bannerImage?.url} headerVariant="solid">
+  <CaseStudyDetails caseStudy={caseStudy} />
+</BaseLayout>
