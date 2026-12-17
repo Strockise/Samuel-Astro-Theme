@@ -5,7 +5,7 @@
   "private": true,
   "description": "Samuel: a personal brand Astro theme with a Strapi CMS for blogs, books and case studies.",
   "engines": {
-    "node": ">=22.23.4"
+    "node": ">=22.23.4 <25"
   },
   "scripts": {
     "dev": "astro dev",
